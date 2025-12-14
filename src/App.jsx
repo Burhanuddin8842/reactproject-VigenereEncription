@@ -19,9 +19,9 @@ const App = () => {
   }
   return (
     <>
-      <div className="w-screen h-screen bg-black select-none">
+      <div className="w-screen h-screen bg-black select-none transition-all duration-300">
         <h1 className="capitalize text-4xl text-center font-bold h-[8vh] text-white p-2">Vinegere Encryption & Decrytion</h1>
-        <nav className="flex justify-center items-center">
+        <nav className="flex justify-center items-center transition transition-all duration-300">
           <div className={`p-3 h-[8vh] select-none cursor-pointer ${Enc ? "bg-white" : "bg-black text-white"}`} onClick={Encryption}>
             <h2 className="text-xl font-sans">Encryption</h2>
           </div>
